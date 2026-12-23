@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "id": "njpw-wrestle-kingdom-21",
+      "promotion": "njpw",
+      "show": "NJPW",
+      "title": "Wrestle Kingdom 21",
+      "start": "2027-01-04T16:30:00+09:00",
+      "timeEstimated": true,
+      "zone": "Asia/Tokyo",
+      "venue": "Tokyo Dome in Tokyo, Japan",
+      "details": "New Japan's biggest show of the year. The first match is listed for 4:30 PM in Tokyo, with doors at 2:30 PM, but sources differ, so check NJPW World closer to the date. Recent Wrestle Kingdoms have had English commentary on NJPW World. The commentary team is usually announced just before the show.",
+      "card": [],
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/",
+          "note": "Live worldwide. English commentary is expected."
+        }
+      ],
+      "commentary": "English commentary expected, not yet confirmed",
+      "premium": true
+    },
+    {
+      "id": "noah-new-years-eve-2026",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH New Year's Eve 2026",
+      "date": "2026-12-31",
+      "zone": "Asia/Tokyo",
+      "venue": "Yokohama BUNTAI in Yokohama, Japan",
+      "details": "The start time hasn't been announced. NOAH's recent big shows have streamed live on Wrestle Universe, with English commentary on some of them.",
+      "card": [],
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/",
+          "note": "Check the event page for English commentary."
+        }
+      ],
+      "commentary": "English commentary not yet confirmed"
+    },
+    {
+      "id": "noah-the-new-year-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH The New Year 2027",
+      "date": "2027-01-01",
+      "zone": "Asia/Tokyo",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "details": "The start time hasn't been announced. NOAH The New Year 2026 had live English commentary on Wrestle Universe, so this one may too.",
+      "card": [],
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/",
+          "note": "Check the event page for English commentary."
+        }
+      ],
+      "commentary": "English commentary not yet confirmed"
+    },
+    {
+      "id": "njpw-new-beginning-osaka-2027",
+      "promotion": "njpw",
+      "show": "NJPW",
+      "title": "The New Beginning in Osaka 2027",
+      "start": "2027-02-13T16:00:00+09:00",
+      "timeEstimated": true,
+      "zone": "Asia/Tokyo",
+      "venue": "Edion Arena Osaka in Osaka, Japan",
+      "details": "The last show of the New Beginning tour. One source lists a 4 PM start in Japan, so the time is an estimate. Check NJPW World closer to the date, including for English commentary.",
+      "card": [],
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/",
+          "note": "Live worldwide. English commentary is usually offered on major shows."
+        }
+      ],
+      "commentary": "English commentary not yet confirmed",
+      "premium": true
+    },
+    {
+      "id": "njpw-cmll-fantasticamania-sendai-2027",
+      "promotion": "cmll",
+      "show": "NJPW x CMLL",
+      "title": "FantasticaMania 2027 in Sendai",
+      "date": "2027-02-17",
+      "zone": "Asia/Tokyo",
+      "venue": "Sendai Sun Plaza Hall in Sendai, Japan",
+      "details": "Lucha libre stars from CMLL on an NJPW tour. The date comes from one report and the start time isn't announced. Check NJPW World to confirm.",
+      "card": [],
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ],
+      "commentary": "English commentary not yet confirmed"
+    },
+    {
+      "id": "njpw-cmll-fantasticamania-korakuen-2027",
+      "promotion": "cmll",
+      "show": "NJPW x CMLL",
+      "title": "FantasticaMania 2027 at Korakuen Hall",
+      "date": "2027-02-27",
+      "zone": "Asia/Tokyo",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "details": "The Tokyo leg of FantasticaMania 2027. Reports differ on the exact nights (February 25 to 27 at Korakuen Hall), and the start time isn't announced. Check NJPW World to confirm.",
+      "card": [],
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ],
+      "commentary": "English commentary not yet confirmed"
+    },
+    {
+      "id": "mlw-fusion-taping-atlanta-2027",
+      "promotion": "mlw",
+      "show": "Major League Wrestling",
+      "title": "MLW Fusion TV taping in Atlanta",
+      "date": "2027-02-20",
+      "zone": "America/New_York",
+      "venue": "Center Stage in Atlanta, GA",
+      "details": "A live-audience taping for MLW Fusion. It is not broadcast live, and the episodes air later. The start time isn't announced.",
+      "card": [],
+      "watch": [
+        {
+          "name": "MLW",
+          "url": "https://mlw.com/",
+          "note": "Taping. Episodes air later on MLW's platforms."
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-23",
+  "version": 1
+}

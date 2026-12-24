@@ -1,22 +1,7 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:31:56Z",
+  "updated": "2026-12-24T07:07:07Z",
   "events": [
-    {
-      "id": "preview-aew-dynamite-2026-12-23",
-      "promotion": "aew",
-      "show": "AEW Dynamite",
-      "title": "AEW Dynamite",
-      "zone": "America/New_York",
-      "start": "2026-12-23T20:00:00-05:00",
-      "correctionOnly": true,
-      "card": [
-        "Konosuke Takeshita vs. Wardlow vs. Nick Wayne in a three-way"
-      ],
-      "cardSource": "Pro Wrestling Dot Net",
-      "info": "https://prowrestling.net/site/2026/12/23/aew-dynamite-preview-the-holiday-bash-edition-final-episode-of-2026/",
-      "src": "previews"
-    },
     {
       "id": "fix-stardom-xmas-2026",
       "promotion": "stardom",

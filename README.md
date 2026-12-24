@@ -1,10 +1,10 @@
 # Bell Time event feed
 
-Events for the Bell Time wrestling schedule app that its other sources don't cover: independent and Japanese promotions, one-off shows, match cards and corrections. The app reads `events.json` from this repository, so a change here reaches the app without an app update.
+Events for the Bell Time wrestling schedule app that its other sources don't cover: independent and Japanese promotions, one-off shows, match cards and corrections. From version 1.1 the app reads the list from a Cloudflare service, so new shows reach the app without an app update. Version 1.0 reads `events.json` from this repository.
 
 ## How it is kept up to date
 
-Every half hour a GitHub Action runs `update.py`, which reads promotions' own public pages and saves `events.json` when something changed.
+Every half hour a Cloudflare service runs `update.py`, which reads promotions' own public pages and saves the list when something changed. The `events.json` here is a copy of that list, updated by hand.
 
 - Read automatically: House of Glory's ticket page, NOAH, Revolution Pro, PROGRESS, wXw, Over The Top Wrestling, EVE, NORTH, ATTACK!, BODYSLAM, DEFY, MLW, Maple Leaf Pro, IWTV's live schedule, and the matches and start times in Pro Wrestling Dot Net's previews of weekly shows.
 - Optional: live streams scheduled on YouTube. Add a YouTube Data API key as the repository secret `YOUTUBE_API_KEY`.

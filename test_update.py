@@ -258,5 +258,17 @@ class Combining(unittest.TestCase):
             u.build([], [], {"gcw": [item("a", title="One"), item("a", title="Two")]})
 
 
+    def test_the_cloudflare_copy_is_up_to_date(self):
+        import pathlib
+        import sys
+        folder = pathlib.Path(__file__).resolve().parent / "worker"
+        if not folder.is_dir():
+            self.skipTest("the worker folder isn't here")
+        sys.path.insert(0, str(folder))
+        import pack
+        for name, text in pack.packed().items():
+            self.assertEqual((folder / "src" / name).read_text("utf-8"), text, f"run python3 pack.py: {name} is old")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -228,8 +228,9 @@ def revpro(page=None):
     return found
 
 
-def progress(page=None, fetch=get):
+def progress(page=None, fetch=None):
     """PROGRESS's event pages, which give the time the show starts."""
+    fetch = fetch or get
     page = page or fetch("https://www.progresswrestling.com/events/")
     urls = dict.fromkeys(re.findall(r"https://www\.progresswrestling\.com/event/[a-z0-9-]+/", page))
     found = []
@@ -441,8 +442,9 @@ GERMAN_DAYS = "montag dienstag mittwoch donnerstag freitag samstag sonntag".spli
 MYAEW_MAYBE = "Some {} shows stream live here. This one isn't confirmed."
 
 
-def wxw(page=None, fetch=get):
+def wxw(page=None, fetch=None):
     """wXw's list of coming events, and each event's own page for the time and the hall."""
+    fetch = fetch or get
     page = page or fetch("https://www.wxw-wrestling.com/pages/events/naechste-events.php")
     rows = re.findall(r'(?s)<tr class="post-top">(.*?)</tr>', page)
     if not rows:
@@ -790,6 +792,21 @@ def attempt(name):
         return name, None, f"{type(error).__name__}: {error}"
 
 
+def finish(manual, before, outcomes):
+    """The new list, or None when nothing changed or nothing could be read. `outcomes` is what attempt() gave for each source."""
+    for name, found, error in outcomes:
+        print(f"{name}: {error + '. Keeping what it listed last time.' if error else str(len(found)) + ' found'}")
+    if all(error for _, _, error in outcomes):
+        print("No source could be read. Nothing was changed.")
+        return None
+    events = build(manual, before.get("events", []), {name: found for name, found, _ in outcomes})
+    if events == before.get("events"):
+        print(f"No changes. {len(events)} events.")
+        return None
+    print(f"Updated. {len(events)} events.")
+    return {"version": 3, "updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "events": events}
+
+
 def main():
     target = os.path.join(HERE, "events.json")
     manual = json.load(open(os.path.join(HERE, "manual.json"), encoding="utf-8"))["events"]
@@ -797,20 +814,13 @@ def main():
     PREVIOUS[:] = before.get("events", [])
     with ThreadPoolExecutor(8) as pool:
         outcomes = list(pool.map(attempt, SOURCES))
-    results = {name: found for name, found, _ in outcomes}
-    problems = [name for name, _, error in outcomes if error]
-    for name, found, error in outcomes:
-        print(f"{name}: {error + '. Keeping what it listed last time.' if error else str(len(found)) + ' found'}")
-    if len(problems) == len(SOURCES):
-        sys.exit("No source could be read. Nothing was changed.")
-    events = build(manual, before.get("events", []), results)
-    if events == before.get("events"):
-        print(f"No changes. {len(events)} events.")
-        return
-    with open(target, "w", encoding="utf-8") as out:
-        json.dump({"version": 3, "updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "events": events}, out, indent=2, ensure_ascii=False)
-        out.write("\n")
-    print(f"Updated. {len(events)} events.")
+    made = finish(manual, before, outcomes)
+    if made:
+        with open(target, "w", encoding="utf-8") as out:
+            json.dump(made, out, indent=2, ensure_ascii=False)
+            out.write("\n")
+    if all(error for _, _, error in outcomes):
+        sys.exit(1)
 
 
 if __name__ == "__main__":

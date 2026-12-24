@@ -1,0 +1,326 @@
+{
+  "events": [
+    {
+      "id": "fix-royal-rumble-2027",
+      "promotion": "wwe",
+      "show": "WWE Premium Live Event",
+      "title": "Royal Rumble 2027",
+      "zone": "America/New_York",
+      "start": "2027-02-06T18:00:00-05:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "State Farm Stadium in Glendale, AZ",
+      "details": "WWE lists the arena start as 3:30 PM in Arizona, which is 5:30 PM Eastern. The broadcast is expected at 6 PM Eastern, though one outlet lists 7 PM."
+    },
+    {
+      "id": "fix-elimination-chamber-2027",
+      "promotion": "wwe",
+      "show": "WWE Premium Live Event",
+      "title": "Elimination Chamber 2027",
+      "zone": "America/New_York",
+      "start": "2027-02-27T18:00:00-05:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Prudential Center in Newark, NJ",
+      "details": "WWE lists the arena start as 5:30 PM Eastern. The broadcast time isn't announced, so 6 PM is an estimate."
+    },
+    {
+      "id": "fix-aew-dynasty-2027",
+      "promotion": "aew",
+      "show": "AEW Pay-Per-View",
+      "title": "AEW Dynasty 2027",
+      "zone": "Europe/London",
+      "start": "2027-02-07T18:00:00+00:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "M&S Bank Arena in Liverpool, England",
+      "details": "AEW lists a 5 PM start in Liverpool, which is noon Eastern and is probably the pre-show. One outlet lists 1 PM Eastern for the main show. The arena's own page says 8 PM local, so check closer to the date."
+    },
+    {
+      "id": "fix-aew-new-years-smash-2027",
+      "promotion": "aew",
+      "show": "AEW Dynamite",
+      "title": "AEW Dynamite: New Year's Smash",
+      "zone": "America/New_York",
+      "start": "2027-01-01T16:00:00-05:00",
+      "correctionOnly": true,
+      "card": [
+        "AEW World Championship: MJF (champion) vs. Konosuke Takeshita"
+      ],
+      "details": "A special afternoon start on New Year's Day."
+    },
+    {
+      "id": "fix-tna-genesis-2027",
+      "promotion": "tna",
+      "show": "TNA iMPACT!",
+      "title": "TNA iMPACT!: Genesis",
+      "zone": "America/New_York",
+      "start": "2027-02-04T21:00:00-05:00",
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Curtis Culwell Center in Garland, TX"
+    },
+    {
+      "id": "fix-stardom-xmas-2026",
+      "promotion": "stardom",
+      "show": "STARDOM",
+      "title": "Stardom X'mas Night 2026",
+      "zone": "Asia/Tokyo",
+      "start": "2026-12-24T18:30:00+09:00",
+      "correctionOnly": true,
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "card": [
+        "Future of Stardom Championship: Ranna Yagami vs. Akira Kurogane"
+      ]
+    },
+    {
+      "id": "fix-stardom-dream-queendom-2026",
+      "promotion": "stardom",
+      "show": "STARDOM",
+      "title": "Stardom Dream Queendom 2026",
+      "zone": "Asia/Tokyo",
+      "start": "2026-12-29T17:00:00+09:00",
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Ryogoku Kokugikan in Tokyo, Japan",
+      "card": [
+        "World of Stardom Championship: Suzu Suzuki vs. Rina",
+        "Wonder of Stardom Championship: Hanan vs. Hazuki",
+        "Goddesses of Stardom Championship: AZM and Miyu Amasaki vs. Momo Watanabe and Saya Kamitani",
+        "High Speed Championship: Yuna Mizumori vs. Ema Maishima",
+        "Pro-Wrestling EVE Tag Team Championship: Maika and Hanako vs. Saya Iida and Utami Hayashishita vs. Aya Sakura and Sayaka Kurara vs. Saori Anou and Fuwa-chan",
+        "Maki Itoh vs. Natsuko Tora",
+        "Natsupoi vs. Rian"
+      ],
+      "watch": [
+        {
+          "name": "Stagecrowd",
+          "url": "https://intl.stagecrowd.live/",
+          "note": "International live stream, listed at 4,400 yen"
+        }
+      ],
+      "commentary": "English commentary",
+      "details": "Stardom's own page lists Japanese and English commentary on the pay-per-view stream."
+    },
+    {
+      "id": "fix-stardom-new-year-dream-2027",
+      "promotion": "stardom",
+      "show": "STARDOM",
+      "title": "Stardom New Year Dream 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-03T14:00:00+09:00",
+      "correctionOnly": true,
+      "venue": "Yokohama Budokan in Yokohama, Japan",
+      "details": "Natsupoi's retirement show."
+    },
+    {
+      "id": "tjpw-year-end-party-2026",
+      "promotion": "tjpw",
+      "show": "Tokyo Joshi Pro",
+      "title": "TJPW Year-End Party 2026",
+      "zone": "Asia/Tokyo",
+      "start": "2026-12-26T18:30:00+09:00",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "card": [
+        "Farewell match: Yuki Kamifuku and Shoko Nakajima vs. Miyu Yamashita and Mizuki",
+        "First Unlimited Princess Championship: battle royal",
+        "International Princess Championship contender match: Wakana Uehara vs. Himawari vs. Toga vs. Shino Suzuki vs. Mifu Ashida",
+        "Yuki Aino, Haru Kazashiro and Shion Kanzaki vs. Suzume, Arisu Endo and Ren Konatsu",
+        "Yuki Arai vs. Uta Takami",
+        "Momo Sato and Yui vs. Chieri Sakimori and Karen Ayase"
+      ],
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en"
+        }
+      ],
+      "commentary": "English commentary",
+      "details": "Yuki Kamifuku's graduation show."
+    },
+    {
+      "id": "tjpw-new-year-princess-2027",
+      "promotion": "tjpw",
+      "show": "Tokyo Joshi Pro",
+      "title": "TJPW New Year Princess '27",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-04T11:00:00+09:00",
+      "premium": true,
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en"
+        }
+      ],
+      "commentary": "English commentary",
+      "card": [
+        "Princess of Princess Championship: Shoko Nakajima vs. Miu Watanabe",
+        "Princess Tag Team Championship: Yuki Aino and Haru Kazashiro vs. Suzume and Arisu Endo",
+        "Yuki Arai and Uta Takami vs. Ryo Mizunami and Chihiro Hashimoto",
+        "Miyu Yamashita and Momo Sato vs. Mei Suruga and Mizuki"
+      ]
+    },
+    {
+      "id": "noah-new-years-eve-2026",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH The New Year Eve 2026",
+      "zone": "Asia/Tokyo",
+      "start": "2026-12-31T15:00:00+09:00",
+      "premium": true,
+      "venue": "Yokohama Buntai in Yokohama, Japan",
+      "commentary": "English commentary",
+      "details": "A dark match starts at 2:40 PM in Japan.",
+      "card": [
+        "GHC Heavyweight Championship: Tetsuya Naito vs. Kaito Kiyomiya",
+        "GHC Junior Heavyweight Championship: Kai Fujimura vs. Daiki Odashima",
+        "Kenoh vs. Katsuhiko Nakajima",
+        "GHC Tag Team Championship: Manabu Soya and Yuki Iino vs. Dragon Bane and Alpha Wolf",
+        "Ozawa vs. Yoshitatsu",
+        "Mirai and Takumi Iroha vs. Great Sakuya and CoCo",
+        "GHC 200 Championship: Tetsuya Endo vs. Ulka Sasaki",
+        "GLEAT G-REX Championship: Atsushi Kotoge vs. Kaito Ishida",
+        "Luis Mante vs. Yoshiki Inamura",
+        "NOAH The Rumble",
+        "GHC Junior Heavyweight Tag Team Championship: Yo-Hey and Jun Masaoka vs. Kid Lykos 1 and Kid Lykos 2",
+        "Yuto Koyanagi and Hiroto Tsuruya vs. Ryusei and Hiroya Namiki"
+      ],
+      "with": "noah"
+    },
+    {
+      "id": "noah-the-new-year-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH The New Year 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-01T18:30:00+09:00",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "with": "noah"
+    },
+    {
+      "id": "noah-taniguchi-retirement-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "Shuhei Taniguchi Retirement: Last Wyvern Final",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-10T18:30:00+09:00",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "with": "noah"
+    },
+    {
+      "id": "noah-legacy-rise-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "Legacy Rise 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-11T18:30:00+09:00",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "with": "noah"
+    },
+    {
+      "id": "njpw-wrestle-kingdom-21",
+      "promotion": "njpw",
+      "show": "NJPW",
+      "title": "Wrestle Kingdom 21",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-04T16:30:00+09:00",
+      "premium": true,
+      "venue": "Tokyo Dome in Tokyo, Japan",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Live with English commentary, listed at $39.99"
+        },
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ],
+      "commentary": "English commentary",
+      "details": "New Japan's biggest show of the year. The pre-show New Japan Ranbo is planned for 3:30 PM in Tokyo, an hour before the main card.",
+      "card": [
+        "IWGP Heavyweight Championship contender match: New Japan Ranbo",
+        "NEVER and STRONG Openweight Championships: Aaron Wolf vs. Boltin Oleg",
+        "IWGP Junior Heavyweight Tag Team Championship: Mascara Dorada and Mistico vs. Robbie X and Taiji Ishimori vs. Kosei Fujita and Robbie Eagles",
+        "HENARE vs. Callum Newman",
+        "CMLL World Heavyweight Championship: Zack Sabre Jr. vs. Hechicero",
+        "Unbound match: Shingo Takagi vs. Jon Moxley",
+        "Ryohei Oiwa vs. MJF",
+        "IWGP Global Heavyweight Championship: Yuya Uemura vs. Gabe Kidd",
+        "IWGP Junior Heavyweight Championship: YOH vs. SHO",
+        "IWGP Heavyweight Championship: Yota Tsuji vs. Kenny Omega"
+      ]
+    },
+    {
+      "id": "njpw-new-beginning-osaka-2027",
+      "promotion": "njpw",
+      "show": "NJPW",
+      "title": "The New Beginning in Osaka 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-02-13T16:00:00+09:00",
+      "premium": true,
+      "venue": "Edion Arena Osaka in Osaka, Japan",
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ]
+    },
+    {
+      "id": "njpw-cmll-fantasticamania-sendai-2027",
+      "promotion": "cmll",
+      "show": "NJPW x CMLL",
+      "title": "Fantastica Mania 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-02-17T18:30:00+09:00",
+      "venue": "Sendai Sunplaza Hall in Miyagi, Japan",
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ]
+    },
+    {
+      "id": "njpw-cmll-fantasticamania-korakuen-2027",
+      "promotion": "cmll",
+      "show": "NJPW x CMLL",
+      "title": "Fantastica Mania 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-02-27T11:30:00+09:00",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "watch": [
+        {
+          "name": "NJPW World",
+          "url": "https://njpwworld.com/"
+        }
+      ]
+    },
+    {
+      "id": "mlw-fusion-taping-atlanta-2027",
+      "promotion": "mlw",
+      "show": "Major League Wrestling",
+      "title": "MLW Fusion TV taping in Atlanta",
+      "zone": "America/New_York",
+      "venue": "Center Stage in Atlanta, GA",
+      "watch": [
+        {
+          "name": "MLW",
+          "url": "https://mlw.com/",
+          "note": "Taping. Episodes air later on Tubi."
+        }
+      ],
+      "details": "A live-audience taping for MLW Fusion. It is not broadcast live. Ticket sellers list a 7 PM start. Blue Panther and Barbaro Cavernario are announced.",
+      "start": "2027-02-20T19:00:00-05:00"
+    }
+  ]
+}

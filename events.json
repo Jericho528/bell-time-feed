@@ -1,82 +1,21 @@
 {
-  "version": 2,
-  "updated": "2026-12-23",
+  "version": 3,
+  "updated": "2026-12-24T04:31:56Z",
   "events": [
     {
-      "id": "fix-royal-rumble-2027",
-      "promotion": "wwe",
-      "show": "WWE Premium Live Event",
-      "title": "Royal Rumble 2027",
-      "zone": "America/New_York",
-      "start": "2027-02-06T18:00:00-05:00",
-      "timeEstimated": true,
-      "correctionOnly": true,
-      "premium": true,
-      "venue": "State Farm Stadium in Glendale, AZ",
-      "details": "WWE lists the arena start as 3:30 PM in Arizona, which is 5:30 PM Eastern. The broadcast is expected at 6 PM Eastern, though one outlet lists 7 PM."
-    },
-    {
-      "id": "fix-elimination-chamber-2027",
-      "promotion": "wwe",
-      "show": "WWE Premium Live Event",
-      "title": "Elimination Chamber 2027",
-      "zone": "America/New_York",
-      "start": "2027-02-27T18:00:00-05:00",
-      "timeEstimated": true,
-      "correctionOnly": true,
-      "premium": true,
-      "venue": "Prudential Center in Newark, NJ",
-      "details": "WWE lists the arena start as 5:30 PM Eastern. The broadcast time isn't announced, so 6 PM is an estimate."
-    },
-    {
-      "id": "fix-aew-dynasty-2027",
-      "promotion": "aew",
-      "show": "AEW Pay-Per-View",
-      "title": "AEW Dynasty 2027",
-      "zone": "Europe/London",
-      "start": "2027-02-07T18:00:00+00:00",
-      "timeEstimated": true,
-      "correctionOnly": true,
-      "premium": true,
-      "venue": "M&S Bank Arena in Liverpool, England",
-      "details": "AEW lists a 5 PM start in Liverpool, which is noon Eastern and is probably the pre-show. One outlet lists 1 PM Eastern for the main show. The arena's own page says 8 PM local, so check closer to the date."
-    },
-    {
-      "id": "fix-aew-holiday-bash-2026",
+      "id": "preview-aew-dynamite-2026-12-23",
       "promotion": "aew",
       "show": "AEW Dynamite",
-      "title": "AEW Dynamite: Holiday Bash",
+      "title": "AEW Dynamite",
       "zone": "America/New_York",
       "start": "2026-12-23T20:00:00-05:00",
       "correctionOnly": true,
       "card": [
-        "Konosuke Takeshita vs. Wardlow vs. Nick Wayne",
-        "MJF speaks for the first time since winning the AEW World Championship"
-      ]
-    },
-    {
-      "id": "fix-aew-new-years-smash-2027",
-      "promotion": "aew",
-      "show": "AEW Dynamite",
-      "title": "AEW Dynamite: New Year's Smash",
-      "zone": "America/New_York",
-      "start": "2027-01-01T16:00:00-05:00",
-      "correctionOnly": true,
-      "card": [
-        "AEW World Championship: MJF (champion) vs. Konosuke Takeshita"
+        "Konosuke Takeshita vs. Wardlow vs. Nick Wayne in a three-way"
       ],
-      "details": "A special afternoon start on New Year's Day."
-    },
-    {
-      "id": "fix-tna-genesis-2027",
-      "promotion": "tna",
-      "show": "TNA iMPACT!",
-      "title": "TNA iMPACT!: Genesis",
-      "zone": "America/New_York",
-      "start": "2027-02-04T21:00:00-05:00",
-      "correctionOnly": true,
-      "premium": true,
-      "venue": "Curtis Culwell Center in Garland, TX"
+      "cardSource": "Pro Wrestling Dot Net",
+      "info": "https://prowrestling.net/site/2026/12/23/aew-dynamite-preview-the-holiday-bash-edition-final-episode-of-2026/",
+      "src": "previews"
     },
     {
       "id": "fix-stardom-xmas-2026",
@@ -92,43 +31,61 @@
       ]
     },
     {
-      "id": "fix-stardom-dream-queendom-2026",
-      "promotion": "stardom",
-      "show": "STARDOM",
-      "title": "Stardom Dream Queendom 2026",
-      "zone": "Asia/Tokyo",
-      "start": "2026-12-29T17:00:00+09:00",
-      "correctionOnly": true,
-      "premium": true,
-      "venue": "Ryogoku Kokugikan in Tokyo, Japan",
-      "card": [
-        "World of Stardom Championship: Suzu Suzuki vs. Rina",
-        "Wonder of Stardom Championship: Hanan vs. Hazuki",
-        "Goddesses of Stardom Championship: AZM and Miyu Amasaki vs. Momo Watanabe and Saya Kamitani",
-        "High Speed Championship: Yuna Mizumori vs. Ema Maishima",
-        "Pro-Wrestling EVE Tag Team Championship: Maika and Hanako vs. Saya Iida and Utami Hayashishita vs. Aya Sakura and Sayaka Kurara vs. Saori Anou and Fuwa-chan",
-        "Maki Itoh vs. Natsuko Tora",
-        "Natsupoi vs. Rian"
-      ],
+      "id": "iwtv-3781",
+      "promotion": "indie",
+      "show": "Beyond Wrestling",
+      "title": "DC's No Presents For Christmas Eve",
+      "zone": "America/New_York",
+      "start": "2026-12-24T20:00:00-05:00",
+      "src": "iwtv",
       "watch": [
         {
-          "name": "Stagecrowd",
-          "url": "https://intl.stagecrowd.live/",
-          "note": "International live stream"
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-wrestling-open-ep-260-2026-11-24",
+          "note": "Live with an IWTV subscription"
         }
       ],
-      "commentary": "English commentary not confirmed. Check the Stagecrowd page."
+      "info": "https://independentwrestling.tv/schedule"
     },
     {
-      "id": "fix-stardom-new-year-dream-2027",
-      "promotion": "stardom",
-      "show": "STARDOM",
-      "title": "Stardom New Year Dream 2027",
-      "zone": "Asia/Tokyo",
-      "start": "2027-01-03T14:00:00+09:00",
+      "id": "mlw-fusion-2026-12-24",
+      "promotion": "mlw",
+      "show": "MLW Fusion",
+      "title": "MLW Fusion",
+      "zone": "America/New_York",
+      "start": "2026-12-24T20:00:00-05:00",
+      "src": "mlw",
+      "timeEstimated": true,
+      "watch": [
+        {
+          "name": "Tubi",
+          "url": "https://tubitv.com/series/300022585/mlw-fusion",
+          "note": "Free"
+        },
+        {
+          "name": "MLW on YouTube",
+          "url": "https://www.youtube.com/@MLW",
+          "note": "Replay on Saturdays at 6:05 PM Eastern"
+        }
+      ],
+      "info": "https://mlw.com/",
+      "runtimeMinutes": 60,
+      "details": "Fusion's usual slot. MLW hasn't announced this episode yet, and holiday weeks can be skipped."
+    },
+    {
+      "id": "preview-wwe-smackdown-2026-12-25",
+      "promotion": "wwe",
+      "show": "WWE SmackDown",
+      "title": "WWE SmackDown",
+      "zone": "America/New_York",
+      "start": "2026-12-25T20:00:00-05:00",
       "correctionOnly": true,
-      "venue": "Yokohama Budokan in Yokohama, Japan",
-      "details": "Natsupoi's retirement show."
+      "card": [
+        "Danhausen vs. Ricky Saints in a Very Nice, Very Evil Street Fight"
+      ],
+      "cardSource": "Pro Wrestling Dot Net",
+      "info": "https://prowrestling.net/site/2026/12/21/wwe-smackdown-preview-the-christmas-night-edition-2/",
+      "src": "previews"
     },
     {
       "id": "tjpw-year-end-party-2026",
@@ -156,6 +113,341 @@
       "details": "Yuki Kamifuku's graduation show."
     },
     {
+      "id": "revpro-southampton-live-in-southampton-45",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Southampton 45",
+      "zone": "Europe/London",
+      "start": "2026-12-28T16:30:00+00:00",
+      "src": "revpro",
+      "venue": "The 1865 in Southampton, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/southampton-live-in-southampton-45"
+    },
+    {
+      "id": "preview-wwe-raw-2026-12-28",
+      "promotion": "wwe",
+      "show": "WWE Raw",
+      "title": "WWE Raw",
+      "zone": "America/New_York",
+      "start": "2026-12-28T19:00:00-05:00",
+      "correctionOnly": true,
+      "card": [
+        "Penta and Je’Von Evans vs. Cruz Montana and Carmelo Hayes for the World Tag Team Titles",
+        "Ethan Page vs. Joe Hendry"
+      ],
+      "cardSource": "Pro Wrestling Dot Net",
+      "info": "https://prowrestling.net/site/2026/12/22/wwe-raw-preview-world-tag-team-title-match-early-start-time-for-mondays-show/",
+      "src": "previews"
+    },
+    {
+      "id": "fix-stardom-dream-queendom-2026",
+      "promotion": "stardom",
+      "show": "STARDOM",
+      "title": "Stardom Dream Queendom 2026",
+      "zone": "Asia/Tokyo",
+      "start": "2026-12-29T17:00:00+09:00",
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Ryogoku Kokugikan in Tokyo, Japan",
+      "card": [
+        "World of Stardom Championship: Suzu Suzuki vs. Rina",
+        "Wonder of Stardom Championship: Hanan vs. Hazuki",
+        "Goddesses of Stardom Championship: AZM and Miyu Amasaki vs. Momo Watanabe and Saya Kamitani",
+        "High Speed Championship: Yuna Mizumori vs. Ema Maishima",
+        "Pro-Wrestling EVE Tag Team Championship: Maika and Hanako vs. Saya Iida and Utami Hayashishita vs. Aya Sakura and Sayaka Kurara vs. Saori Anou and Fuwa-chan",
+        "Maki Itoh vs. Natsuko Tora",
+        "Natsupoi vs. Rian"
+      ],
+      "watch": [
+        {
+          "name": "Stagecrowd",
+          "url": "https://intl.stagecrowd.live/",
+          "note": "International live stream, listed at 4,400 yen"
+        }
+      ],
+      "commentary": "English commentary",
+      "details": "Stardom's own page lists Japanese and English commentary on the pay-per-view stream."
+    },
+    {
+      "id": "preview-wwe-nxt-2026-12-29",
+      "promotion": "wwe",
+      "show": "WWE NXT",
+      "title": "WWE NXT",
+      "zone": "America/New_York",
+      "start": "2026-12-29T20:00:00-05:00",
+      "correctionOnly": true,
+      "card": [
+        "Tony D’Angelo vs. Myles Borne in a Last Man Standing match",
+        "Romeo Moreno and Noam Dar vs. Ricky Smokes and Brad Baylor for the NXT Tag Team Titles",
+        "Zaria vs. Kali Armstrong",
+        "Dorian Van Dux and Sean Legacy vs. two members of BirthRight"
+      ],
+      "cardSource": "Pro Wrestling Dot Net",
+      "info": "https://prowrestling.net/site/2026/12/23/nxt-tv-preview-the-final-episode-of-2026/",
+      "src": "previews"
+    },
+    {
+      "id": "progress-chapter-201-unboxing-ix-snow-mercy",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Chapter 201: Unboxing IX: Snow Mercy",
+      "zone": "Europe/London",
+      "start": "2026-12-30T19:00:00+00:00",
+      "src": "progress",
+      "venue": "Electric Ballroom in London",
+      "info": "https://www.progresswrestling.com/event/chapter-201-unboxing-ix-snow-mercy/",
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "noah-new-years-eve-2026",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH The New Year Eve 2026",
+      "zone": "Asia/Tokyo",
+      "premium": true,
+      "venue": "Yokohama Buntai in Yokohama, Japan",
+      "commentary": "English commentary",
+      "details": "A dark match starts at 2:40 PM in Japan.",
+      "card": [
+        "GHC Heavyweight Championship: Tetsuya Naito vs. Kaito Kiyomiya",
+        "GHC Junior Heavyweight Championship: Kai Fujimura vs. Daiki Odashima",
+        "Kenoh vs. Katsuhiko Nakajima",
+        "GHC Tag Team Championship: Manabu Soya and Yuki Iino vs. Dragon Bane and Alpha Wolf",
+        "Ozawa vs. Yoshitatsu",
+        "Mirai and Takumi Iroha vs. Great Sakuya and CoCo",
+        "GHC 200 Championship: Tetsuya Endo vs. Ulka Sasaki",
+        "GLEAT G-REX Championship: Atsushi Kotoge vs. Kaito Ishida",
+        "Luis Mante vs. Yoshiki Inamura",
+        "NOAH The Rumble",
+        "GHC Junior Heavyweight Tag Team Championship: Yo-Hey and Jun Masaoka vs. Kid Lykos 1 and Kid Lykos 2",
+        "Yuto Koyanagi and Hiroto Tsuruya vs. Ryusei and Hiroya Namiki"
+      ],
+      "start": "2026-12-31T15:00:00+09:00",
+      "src": "noah",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en/lives/BDyE67CHdgHSYY3V16mBN",
+          "note": null
+        }
+      ],
+      "info": "https://www.noah.co.jp/schedule/899/"
+    },
+    {
+      "id": "iwtv-3784",
+      "promotion": "indie",
+      "show": "Blitzkrieg Pro",
+      "title": "For Anybody, But Not Everyone",
+      "zone": "America/New_York",
+      "start": "2026-12-31T16:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-blitzkrieg-pro-2026-11-28",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "iwtv-3782",
+      "promotion": "indie",
+      "show": "Wrestling Open",
+      "title": "Wrestling Open Episode 261",
+      "zone": "America/New_York",
+      "start": "2026-12-31T20:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-wrestling-open-ep-261-2026-11-24",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "mlw-fusion-2026-12-31",
+      "promotion": "mlw",
+      "show": "MLW Fusion",
+      "title": "MLW Fusion",
+      "zone": "America/New_York",
+      "start": "2026-12-31T20:00:00-05:00",
+      "src": "mlw",
+      "timeEstimated": true,
+      "watch": [
+        {
+          "name": "Tubi",
+          "url": "https://tubitv.com/series/300022585/mlw-fusion",
+          "note": "Free"
+        },
+        {
+          "name": "MLW on YouTube",
+          "url": "https://www.youtube.com/@MLW",
+          "note": "Replay on Saturdays at 6:05 PM Eastern"
+        }
+      ],
+      "info": "https://mlw.com/",
+      "runtimeMinutes": 60,
+      "details": "Fusion's usual slot. MLW hasn't announced this episode yet, and holiday weeks can be skipped."
+    },
+    {
+      "id": "iwtv-3776",
+      "promotion": "indie",
+      "show": "Beyond Wrestling",
+      "title": "Heavy Lives The Crown 2026",
+      "zone": "America/New_York",
+      "start": "2026-12-31T22:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-beyond-wrestling-heavy-lives-the-crown-2026-2026-11-24",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "noah-the-new-year-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH The New Year 2027",
+      "zone": "Asia/Tokyo",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "start": "2027-01-01T18:30:00+09:00",
+      "src": "noah",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en/lives/wHzr5EAeabtn4KGi9cT4Vv",
+          "note": null
+        }
+      ],
+      "info": "https://www.noah.co.jp/schedule/919/"
+    },
+    {
+      "id": "iwtv-3789",
+      "promotion": "indie",
+      "show": "Beyond Wrestling",
+      "title": "Allie Katch presents Marry The Afternoon",
+      "zone": "America/New_York",
+      "start": "2027-01-01T12:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-allie-katch-presents-marry-the-2026-12-01",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "fix-aew-new-years-smash-2027",
+      "promotion": "aew",
+      "show": "AEW Dynamite",
+      "title": "AEW Dynamite: New Year's Smash",
+      "zone": "America/New_York",
+      "start": "2027-01-01T16:00:00-05:00",
+      "correctionOnly": true,
+      "card": [
+        "AEW World Championship: MJF (champion) vs. Konosuke Takeshita"
+      ],
+      "details": "A special afternoon start on New Year's Day."
+    },
+    {
+      "id": "iwtv-3768",
+      "promotion": "indie",
+      "show": "Combat Zone Wrestling",
+      "title": "Best Of The Best 2027",
+      "zone": "America/New_York",
+      "start": "2027-01-01T20:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-czw-best-of-the-best-2027-2026-11-22",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "iwtv-3767",
+      "promotion": "indie",
+      "show": "Beyond Wrestling",
+      "title": "Cannonball Run",
+      "zone": "America/New_York",
+      "start": "2027-01-02T15:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-beyond-wrestling-cannonball-run-2026-11-21",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "fix-stardom-new-year-dream-2027",
+      "promotion": "stardom",
+      "show": "STARDOM",
+      "title": "Stardom New Year Dream 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-03T14:00:00+09:00",
+      "correctionOnly": true,
+      "venue": "Yokohama Budokan in Yokohama, Japan",
+      "details": "Natsupoi's retirement show."
+    },
+    {
+      "id": "ott-f537ad05",
+      "promotion": "ott",
+      "show": "Over The Top Wrestling",
+      "title": "Press Start",
+      "zone": "Europe/London",
+      "start": "2027-01-03T16:00:00+00:00",
+      "timeEstimated": true,
+      "src": "ott",
+      "venue": "Europa Hotel in Belfast, Northern Ireland",
+      "info": "https://www.ottwrestling.com/",
+      "details": "The time is the one on OTT's ticket page, which may be when the doors open."
+    },
+    {
+      "id": "revpro-london-live-in-london-115",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In London 115",
+      "zone": "Europe/London",
+      "start": "2027-01-03T16:30:00+00:00",
+      "src": "revpro",
+      "venue": "Porchester Hall in London, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/london-live-in-london-115"
+    },
+    {
       "id": "tjpw-new-year-princess-2027",
       "promotion": "tjpw",
       "show": "Tokyo Joshi Pro",
@@ -177,102 +469,6 @@
         "Yuki Arai and Uta Takami vs. Ryo Mizunami and Chihiro Hashimoto",
         "Miyu Yamashita and Momo Sato vs. Mei Suruga and Mizuki"
       ]
-    },
-    {
-      "id": "noah-new-years-eve-2026",
-      "promotion": "noah",
-      "show": "Pro Wrestling NOAH",
-      "title": "NOAH The New Year Eve 2026",
-      "zone": "Asia/Tokyo",
-      "start": "2026-12-31T15:00:00+09:00",
-      "premium": true,
-      "venue": "Yokohama Buntai in Yokohama, Japan",
-      "watch": [
-        {
-          "name": "Wrestle Universe",
-          "url": "https://www.wrestle-universe.com/en"
-        }
-      ],
-      "commentary": "English commentary",
-      "details": "A dark match starts at 2:40 PM in Japan.",
-      "card": [
-        "GHC Heavyweight Championship: Tetsuya Naito vs. Kaito Kiyomiya",
-        "GHC Junior Heavyweight Championship: Kai Fujimura vs. Daiki Odashima",
-        "Kenoh vs. Katsuhiko Nakajima",
-        "GHC Tag Team Championship: Manabu Soya and Yuki Iino vs. Dragon Bane and Alpha Wolf",
-        "Ozawa vs. Yoshitatsu",
-        "Mirai and Takumi Iroha vs. Great Sakuya and CoCo",
-        "GHC 200 Championship: Tetsuya Endo vs. Ulka Sasaki",
-        "GLEAT G-REX Championship: Atsushi Kotoge vs. Kaito Ishida",
-        "Luis Mante vs. Yoshiki Inamura",
-        "NOAH The Rumble",
-        "GHC Junior Heavyweight Tag Team Championship: Yo-Hey and Jun Masaoka vs. Kid Lykos 1 and Kid Lykos 2",
-        "Yuto Koyanagi and Hiroto Tsuruya vs. Ryusei and Hiroya Namiki"
-      ]
-    },
-    {
-      "id": "noah-the-new-year-2027",
-      "promotion": "noah",
-      "show": "Pro Wrestling NOAH",
-      "title": "NOAH The New Year 2027",
-      "zone": "Asia/Tokyo",
-      "start": "2027-01-01T18:30:00+09:00",
-      "venue": "Korakuen Hall in Tokyo, Japan",
-      "watch": [
-        {
-          "name": "Wrestle Universe",
-          "url": "https://www.wrestle-universe.com/en"
-        }
-      ],
-      "commentary": "English commentary"
-    },
-    {
-      "id": "noah-taniguchi-retirement-2027",
-      "promotion": "noah",
-      "show": "Pro Wrestling NOAH",
-      "title": "Shuhei Taniguchi Retirement: Last Wyvern Final",
-      "zone": "Asia/Tokyo",
-      "start": "2027-01-10T18:30:00+09:00",
-      "venue": "Korakuen Hall in Tokyo, Japan",
-      "watch": [
-        {
-          "name": "Wrestle Universe",
-          "url": "https://www.wrestle-universe.com/en"
-        }
-      ],
-      "commentary": "English commentary"
-    },
-    {
-      "id": "noah-legacy-rise-2027",
-      "promotion": "noah",
-      "show": "Pro Wrestling NOAH",
-      "title": "Legacy Rise 2027",
-      "zone": "Asia/Tokyo",
-      "start": "2027-01-11T18:30:00+09:00",
-      "venue": "Korakuen Hall in Tokyo, Japan",
-      "watch": [
-        {
-          "name": "Wrestle Universe",
-          "url": "https://www.wrestle-universe.com/en"
-        }
-      ],
-      "commentary": "English commentary"
-    },
-    {
-      "id": "noah-lethal-odyssey-sendai-2027",
-      "promotion": "noah",
-      "show": "Pro Wrestling NOAH",
-      "title": "Lethal Odyssey Tour 2027",
-      "zone": "Asia/Tokyo",
-      "start": "2027-01-16T17:00:00+09:00",
-      "venue": "Sendai PIT in Miyagi, Japan",
-      "watch": [
-        {
-          "name": "Wrestle Universe",
-          "url": "https://www.wrestle-universe.com/en"
-        }
-      ],
-      "details": "No stream is listed yet."
     },
     {
       "id": "njpw-wrestle-kingdom-21",
@@ -310,6 +506,607 @@
       ]
     },
     {
+      "id": "preview-wwe-nxt-2027-01-05",
+      "promotion": "wwe",
+      "show": "WWE NXT",
+      "title": "WWE NXT",
+      "zone": "America/New_York",
+      "start": "2027-01-05T20:00:00-05:00",
+      "correctionOnly": true,
+      "card": [
+        "Cody Rhodes and Zilla Fatu vs. Ricky Smokes and Brad Baylor"
+      ],
+      "cardSource": "Pro Wrestling Dot Net",
+      "info": "https://prowrestling.net/site/2026/12/23/nxt-tv-preview-cody-rhodes-and-zilla-fatu-in-a-tag-team-match-the-first-show-of-2027/",
+      "src": "previews"
+    },
+    {
+      "id": "mlw-fusion-2027-01-07",
+      "promotion": "mlw",
+      "show": "MLW Fusion",
+      "title": "MLW Fusion",
+      "zone": "America/New_York",
+      "start": "2027-01-07T20:00:00-05:00",
+      "src": "mlw",
+      "timeEstimated": true,
+      "watch": [
+        {
+          "name": "Tubi",
+          "url": "https://tubitv.com/series/300022585/mlw-fusion",
+          "note": "Free"
+        },
+        {
+          "name": "MLW on YouTube",
+          "url": "https://www.youtube.com/@MLW",
+          "note": "Replay on Saturdays at 6:05 PM Eastern"
+        }
+      ],
+      "info": "https://mlw.com/",
+      "runtimeMinutes": 60,
+      "details": "Fusion's usual slot. MLW hasn't announced this episode yet, and holiday weeks can be skipped."
+    },
+    {
+      "id": "iwtv-3799",
+      "promotion": "indie",
+      "show": "Freelance Wrestling",
+      "title": "Dues Are Paid",
+      "zone": "America/New_York",
+      "start": "2027-01-08T21:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-freelance-dues-are-paid-2026-12-09",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "wxw-11439",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling 81",
+      "zone": "Europe/Berlin",
+      "start": "2027-01-09T18:00:00+01:00",
+      "src": "wxw",
+      "venue": "Batschkapp in Frankfurt, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-81-Frankfurt-11439.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bodyslam-2027-01-09",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "SkråenSlam 2027",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-01-09T20:00:00+01:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "Skråen in Aalborg, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "eve-evexmarvelous",
+      "promotion": "eve",
+      "show": "Pro-Wrestling: EVE",
+      "title": "EVE x Marvelous",
+      "zone": "Europe/London",
+      "start": "2027-01-09T19:00:00+00:00",
+      "src": "eve",
+      "venue": "Big Penny Social in London, England",
+      "runtimeMinutes": 195,
+      "info": "https://www.evewrestling.com/tickets/evexmarvelous",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some EVE shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "iwtv-3802",
+      "promotion": "indie",
+      "show": "North Shore Pro Wrestling",
+      "title": "Kick Off 2027",
+      "zone": "America/New_York",
+      "start": "2027-01-09T20:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-nspw-2026-12-16",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "noah-taniguchi-retirement-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "Shuhei Taniguchi Retirement: Last Wyvern Final",
+      "zone": "Asia/Tokyo",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "start": "2027-01-10T18:30:00+09:00",
+      "src": "noah",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en/lives/dis16w2YDnxRxJNHSMmSSg",
+          "note": null
+        }
+      ],
+      "info": "https://www.noah.co.jp/schedule/911/"
+    },
+    {
+      "id": "eve-marvelousmanchester",
+      "promotion": "eve",
+      "show": "Pro-Wrestling: EVE",
+      "title": "EVE x Marvelous: Joshi Manchester Takeover",
+      "zone": "Europe/London",
+      "start": "2027-01-10T16:00:00+00:00",
+      "src": "eve",
+      "venue": "Gorilla in Manchester, England",
+      "runtimeMinutes": 150,
+      "info": "https://www.evewrestling.com/tickets/marvelousmanchester",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some EVE shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "noah-legacy-rise-2027",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "Legacy Rise 2027",
+      "zone": "Asia/Tokyo",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "commentary": "English commentary",
+      "start": "2027-01-11T18:30:00+09:00",
+      "src": "noah",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
+        }
+      ],
+      "info": "https://www.noah.co.jp/schedule/920/"
+    },
+    {
+      "id": "iwtv-3803",
+      "promotion": "indie",
+      "show": "Chicago Style Wrestling",
+      "title": "2027 Season Premiere",
+      "zone": "America/New_York",
+      "start": "2027-01-15T20:30:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-chicago-style-wrestling-2027-season-premiere-2026-12-19",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "hog-2485046",
+      "promotion": "hog",
+      "show": "House of Glory",
+      "title": "Repentance",
+      "zone": "America/Chicago",
+      "start": "2027-01-15T20:00:00-06:00",
+      "src": "hog",
+      "venue": "Logan Square Auditorium in Chicago",
+      "info": "https://www.tickettailor.com/events/houseofglorywrestling/2485046",
+      "watch": [
+        {
+          "name": "House of Glory on YouTube",
+          "url": "https://www.youtube.com/@hogwrestling/streams",
+          "note": "Its big shows have streamed here live and free since August 2026"
+        }
+      ],
+      "details": "The start time is from the ticket page."
+    },
+    {
+      "id": "wxw-11445",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Road to 16 Carat Gold 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-01-16T18:00:00+01:00",
+      "src": "wxw",
+      "venue": "Forum Bielefeld in Bielefeld, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Road-to-16-Carat-Gold-2027-Bielefeld-11445.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "defy-2027-01-21",
+      "promotion": "defy",
+      "show": "DEFY Wrestling",
+      "title": "Sub Zero",
+      "zone": "America/New_York",
+      "start": "2027-01-21T20:00:00-05:00",
+      "src": "defy",
+      "timeEstimated": true,
+      "venue": "Lincoln Factory in Detroit, MI",
+      "info": "https://www.defywrestling.com/",
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "DEFY's own Watch link goes here. A live stream of this show isn't confirmed."
+        },
+        {
+          "name": "DEFY on YouTube",
+          "url": "https://www.youtube.com/c/DEFYWrestling",
+          "note": "Recent shows were posted here free afterwards"
+        }
+      ],
+      "details": "The time is the one on DEFY's own page, which may be when the doors open."
+    },
+    {
+      "id": "wxw-11043",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Münster",
+      "zone": "Europe/Berlin",
+      "start": "2027-01-22T20:00:00+01:00",
+      "src": "wxw",
+      "venue": "Sputnikhalle in Münster, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Muenster-11043.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "attack-2027-01-23-hoodie-weather-3",
+      "promotion": "attack",
+      "show": "ATTACK! Pro Wrestling",
+      "title": "Hoodie Weather 3",
+      "zone": "Europe/London",
+      "date": "2027-01-23",
+      "src": "attack",
+      "venue": "Cathays Community Centre in Cardiff, Wales",
+      "info": "https://www.tickettailor.com/events/attackprowrestling/2500121",
+      "details": "No live stream is announced."
+    },
+    {
+      "id": "revpro-cardiff-live-in-cardiff-oku-vs-jacobs",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Cardiff: Oku Vs Jacobs",
+      "zone": "Europe/London",
+      "start": "2027-01-23T15:00:00+00:00",
+      "src": "revpro",
+      "venue": "Tramshed Cardiff in Cardiff, Wales",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/cardiff-live-in-cardiff-oku-vs-jacobs"
+    },
+    {
+      "id": "wxw-11434",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Back to the Roots 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-01-23T19:00:00+01:00",
+      "src": "wxw",
+      "venue": "Turbinenhalle in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Back-to-the-Roots-2027-Oberhausen-11434.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "revpro-coventry-live-in-coventry-16",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Coventry 16",
+      "zone": "Europe/London",
+      "start": "2027-01-24T16:00:00+00:00",
+      "src": "revpro",
+      "venue": "HMV Empire in Coventry, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/coventry-live-in-coventry-16"
+    },
+    {
+      "id": "noah-943",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH All Together",
+      "zone": "Asia/Tokyo",
+      "start": "2027-01-27T18:30:00+09:00",
+      "src": "noah",
+      "venue": "Ota City General Gymnasium in Tokyo, Japan",
+      "info": "https://www.noah.co.jp/schedule/943/",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
+        }
+      ]
+    },
+    {
+      "id": "north-all-roads-lead-north-2027",
+      "promotion": "north",
+      "show": "NORTH Wrestling",
+      "title": "All Roads Lead North 2027",
+      "zone": "Europe/London",
+      "start": "2027-01-30T18:30:00+00:00",
+      "timeEstimated": true,
+      "src": "north",
+      "venue": "Anarchy Brew Co in Newcastle, England",
+      "info": "https://www.northwrestling.co.uk/events/all-roads-lead-north-2027",
+      "details": "The time is the one on NORTH's event page, which may be when the doors open.",
+      "watch": [
+        {
+          "name": "NORTH on Patreon",
+          "url": "https://www.patreon.com/northwrestlingncl",
+          "note": "Shows are posted here afterwards. No live stream is announced."
+        }
+      ]
+    },
+    {
+      "id": "iwtv-3796",
+      "promotion": "indie",
+      "show": "ETU Wrestling",
+      "title": "Cut Slow",
+      "zone": "America/New_York",
+      "start": "2027-01-30T19:00:00-05:00",
+      "src": "iwtv",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/streams/live-etu-wrestling-cut-slow-2026-12-07",
+          "note": "Live with an IWTV subscription"
+        }
+      ],
+      "info": "https://independentwrestling.tv/schedule"
+    },
+    {
+      "id": "progress-chapter-202-release-the-hounds",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Chapter 202: Release the Hounds",
+      "zone": "Europe/London",
+      "start": "2027-01-31T15:00:00+00:00",
+      "src": "progress",
+      "venue": "Electric Ballroom in London",
+      "info": "https://www.progresswrestling.com/event/chapter-202-release-the-hounds/",
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "revpro-london-live-in-london-116",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In London 116",
+      "zone": "Europe/London",
+      "start": "2027-01-31T16:30:00+00:00",
+      "src": "revpro",
+      "venue": "Porchester Hall in London, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/london-live-in-london-116"
+    },
+    {
+      "id": "fix-tna-genesis-2027",
+      "promotion": "tna",
+      "show": "TNA iMPACT!",
+      "title": "TNA iMPACT!: Genesis",
+      "zone": "America/New_York",
+      "start": "2027-02-04T21:00:00-05:00",
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Curtis Culwell Center in Garland, TX"
+    },
+    {
+      "id": "bodyslam-2027-02-05",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "Koldfront",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-02-05T20:00:00+01:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "VoxHall in Aarhus, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "progress-chapter-203-for-the-love-of-progress-v",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Chapter 203: For the Love of Progress V",
+      "zone": "Europe/London",
+      "start": "2027-02-05T20:30:00+00:00",
+      "src": "progress",
+      "venue": "Bowlers Exhibition Centre in Manchester",
+      "info": "https://www.progresswrestling.com/event/chapter-203-for-the-love-of-progress-v/",
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "attack-2027-02-06-whole-again",
+      "promotion": "attack",
+      "show": "ATTACK! Pro Wrestling",
+      "title": "Whole Again",
+      "zone": "Europe/London",
+      "date": "2027-02-06",
+      "src": "attack",
+      "venue": "Mountford Hall in Liverpool, England",
+      "info": "https://www.tickettailor.com/events/attackprowrestling/2518981",
+      "details": "No live stream is announced."
+    },
+    {
+      "id": "revpro-liverpool-high-stakes-2027",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "High Stakes 2027",
+      "zone": "Europe/London",
+      "start": "2027-02-06T17:00:00+00:00",
+      "timeEstimated": true,
+      "src": "revpro",
+      "venue": "Liverpool Olympia in Liverpool, England",
+      "premium": true,
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/liverpool-high-stakes-2027",
+      "details": "The ticket page gives one time, which may be when doors open."
+    },
+    {
+      "id": "bodyslam-2027-02-06",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "Less Than Zero",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-02-06T20:00:00+01:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "Pumpehuset in Copenhagen, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "fix-royal-rumble-2027",
+      "promotion": "wwe",
+      "show": "WWE Premium Live Event",
+      "title": "Royal Rumble 2027",
+      "zone": "America/New_York",
+      "start": "2027-02-06T18:00:00-05:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "State Farm Stadium in Glendale, AZ",
+      "details": "WWE lists the arena start as 3:30 PM in Arizona, which is 5:30 PM Eastern. The broadcast is expected at 6 PM Eastern, though one outlet lists 7 PM."
+    },
+    {
+      "id": "ott-033c475d",
+      "promotion": "ott",
+      "show": "Over The Top Wrestling",
+      "title": "An Evening at the Theatre",
+      "zone": "Europe/Dublin",
+      "start": "2027-02-07T16:00:00+00:00",
+      "timeEstimated": true,
+      "src": "ott",
+      "venue": "Ringside Club, National Stadium in Dublin, Ireland",
+      "info": "https://www.ottwrestling.com/",
+      "details": "The time is the one on OTT's ticket page, which may be when the doors open."
+    },
+    {
+      "id": "fix-aew-dynasty-2027",
+      "promotion": "aew",
+      "show": "AEW Pay-Per-View",
+      "title": "AEW Dynasty 2027",
+      "zone": "Europe/London",
+      "start": "2027-02-07T18:00:00+00:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "M&S Bank Arena in Liverpool, England",
+      "details": "AEW lists a 5 PM start in Liverpool, which is noon Eastern and is probably the pre-show. One outlet lists 1 PM Eastern for the main show. The arena's own page says 8 PM local, so check closer to the date."
+    },
+    {
+      "id": "noah-940",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH Legacy Rise 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-02-11T11:30:00+09:00",
+      "src": "noah",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "info": "https://www.noah.co.jp/schedule/940/",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
+        }
+      ]
+    },
+    {
       "id": "njpw-new-beginning-osaka-2027",
       "promotion": "njpw",
       "show": "NJPW",
@@ -326,6 +1123,24 @@
       ]
     },
     {
+      "id": "revpro-southampton-live-in-southampton-46",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Southampton 46",
+      "zone": "Europe/London",
+      "start": "2027-02-14T16:30:00+00:00",
+      "src": "revpro",
+      "venue": "The 1865 in Southampton, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/southampton-live-in-southampton-46"
+    },
+    {
       "id": "njpw-cmll-fantasticamania-sendai-2027",
       "promotion": "cmll",
       "show": "NJPW x CMLL",
@@ -337,6 +1152,114 @@
         {
           "name": "NJPW World",
           "url": "https://njpwworld.com/"
+        }
+      ]
+    },
+    {
+      "id": "wxw-11414",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Rüthen",
+      "zone": "Europe/Berlin",
+      "start": "2027-02-19T19:00:00+01:00",
+      "src": "wxw",
+      "venue": "Stadthalle in Rüthen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Ruethen-11414.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11565-1",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Dead End 2027: Night 1",
+      "zone": "Europe/Berlin",
+      "start": "2027-02-20T19:00:00+01:00",
+      "src": "wxw",
+      "venue": "Markthalle in Hamburg, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Dead-End-2027-11565.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "mlw-fusion-taping-atlanta-2027",
+      "promotion": "mlw",
+      "show": "Major League Wrestling",
+      "title": "MLW Fusion TV taping in Atlanta",
+      "zone": "America/New_York",
+      "venue": "Center Stage in Atlanta, GA",
+      "watch": [
+        {
+          "name": "MLW",
+          "url": "https://mlw.com/",
+          "note": "Taping. Episodes air later on Tubi."
+        }
+      ],
+      "details": "A live-audience taping for MLW Fusion. It is not broadcast live. Ticket sellers list a 7 PM start. Blue Panther and Barbaro Cavernario are announced.",
+      "start": "2027-02-20T19:00:00-05:00",
+      "info": "https://mlw.com/upcoming-events/"
+    },
+    {
+      "id": "revpro-sheffield-live-in-sheffield-29",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Sheffield 29",
+      "zone": "Europe/London",
+      "start": "2027-02-21T16:00:00+00:00",
+      "src": "revpro",
+      "venue": "Network in Sheffield, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/sheffield-live-in-sheffield-29"
+    },
+    {
+      "id": "wxw-11565-2",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Dead End 2027: Night 2",
+      "zone": "Europe/Berlin",
+      "start": "2027-02-21T18:00:00+01:00",
+      "src": "wxw",
+      "venue": "Markthalle in Hamburg, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Dead-End-2027-11565.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "noah-941",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH Jr. Tag League 2027",
+      "zone": "Asia/Tokyo",
+      "start": "2027-02-24T18:30:00+09:00",
+      "src": "noah",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "info": "https://www.noah.co.jp/schedule/941/",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
         }
       ]
     },
@@ -356,345 +1279,747 @@
       ]
     },
     {
-      "id": "hog-repentance-2027",
-      "promotion": "hog",
-      "show": "House of Glory",
-      "title": "Repentance",
-      "zone": "America/Chicago",
-      "start": "2027-01-15T20:00:00-06:00",
-      "venue": "Logan Square Auditorium in Chicago, IL",
-      "watch": [
-        {
-          "name": "House of Glory on YouTube",
-          "url": "https://www.youtube.com/@hogwrestling",
-          "note": "House of Glory links to its live streams here"
-        }
-      ],
-      "info": "https://www.tickettailor.com/events/houseofglorywrestling",
-      "details": "The start time is from the ticket page."
+      "id": "ott-8ac5a8ba",
+      "promotion": "ott",
+      "show": "Over The Top Wrestling",
+      "title": "Live In Tullamore",
+      "zone": "Europe/Dublin",
+      "start": "2027-02-27T18:00:00+00:00",
+      "timeEstimated": true,
+      "src": "ott",
+      "venue": "St Mary's Community Centre in Tullamore, Ireland",
+      "info": "https://www.ottwrestling.com/",
+      "details": "The time is the one on OTT's ticket page, which may be when the doors open."
     },
     {
-      "id": "hog-culture-clash-2027",
+      "id": "wxw-10880",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Fulda",
+      "zone": "Europe/Berlin",
+      "start": "2027-02-27T19:00:00+01:00",
+      "src": "wxw",
+      "venue": "KUZ Kreuz in Fulda, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Fulda-10880.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "north-monumental-2027",
+      "promotion": "north",
+      "show": "NORTH Wrestling",
+      "title": "Monumental 2027",
+      "zone": "Europe/London",
+      "start": "2027-02-27T18:30:00+00:00",
+      "timeEstimated": true,
+      "src": "north",
+      "venue": "Anarchy Brew Co in Newcastle, England",
+      "info": "https://www.northwrestling.co.uk/events/monumental-2027",
+      "details": "The time is the one on NORTH's event page, which may be when the doors open.",
+      "watch": [
+        {
+          "name": "NORTH on Patreon",
+          "url": "https://www.patreon.com/northwrestlingncl",
+          "note": "Shows are posted here afterwards. No live stream is announced."
+        }
+      ]
+    },
+    {
+      "id": "fix-elimination-chamber-2027",
+      "promotion": "wwe",
+      "show": "WWE Premium Live Event",
+      "title": "Elimination Chamber 2027",
+      "zone": "America/New_York",
+      "start": "2027-02-27T18:00:00-05:00",
+      "timeEstimated": true,
+      "correctionOnly": true,
+      "premium": true,
+      "venue": "Prudential Center in Newark, NJ",
+      "details": "WWE lists the arena start as 5:30 PM Eastern. The broadcast time isn't announced, so 6 PM is an estimate."
+    },
+    {
+      "id": "wxw-11163",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Inner Circle 21",
+      "zone": "Europe/Berlin",
+      "start": "2027-03-04T19:00:00+01:00",
+      "src": "wxw",
+      "venue": "Turock in Essen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Inner-Circle-21-11163.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11162-1",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "16 Carat Gold 2027: Night 1",
+      "zone": "Europe/Berlin",
+      "date": "2027-03-05",
+      "src": "wxw",
+      "venue": "Turbinenhalle 1 in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-16-Carat-Gold-2027-11162.php",
+      "premium": true,
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11162-2",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "16 Carat Gold 2027: Night 2",
+      "zone": "Europe/Berlin",
+      "date": "2027-03-06",
+      "src": "wxw",
+      "venue": "Turbinenhalle 1 in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-16-Carat-Gold-2027-11162.php",
+      "premium": true,
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11162-3",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "16 Carat Gold 2027: Night 3",
+      "zone": "Europe/Berlin",
+      "date": "2027-03-07",
+      "src": "wxw",
+      "venue": "Turbinenhalle 1 in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-16-Carat-Gold-2027-11162.php",
+      "premium": true,
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "revpro-london-live-in-london-117",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In London 117",
+      "zone": "Europe/London",
+      "start": "2027-03-07T16:30:00+00:00",
+      "src": "revpro",
+      "venue": "Porchester Hall in London, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/london-live-in-london-117"
+    },
+    {
+      "id": "noah-942",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH Jr. Tag League 2027: Final",
+      "zone": "Asia/Tokyo",
+      "start": "2027-03-12T18:30:00+09:00",
+      "src": "noah",
+      "venue": "Korakuen Hall in Tokyo, Japan",
+      "info": "https://www.noah.co.jp/schedule/942/",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
+        }
+      ]
+    },
+    {
+      "id": "revpro-cardiff-live-in-cardiff-2",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Cardiff 2",
+      "zone": "Europe/London",
+      "start": "2027-03-14T15:30:00+00:00",
+      "src": "revpro",
+      "venue": "Tramshed Cardiff in Cardiff, Wales",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/cardiff-live-in-cardiff-2"
+    },
+    {
+      "id": "ott-1f272949",
+      "promotion": "ott",
+      "show": "Over The Top Wrestling",
+      "title": "Party Like It's...",
+      "zone": "Europe/Dublin",
+      "start": "2027-03-14T16:00:00+00:00",
+      "timeEstimated": true,
+      "src": "ott",
+      "venue": "Ringside Club, National Stadium in Dublin, Ireland",
+      "info": "https://www.ottwrestling.com/",
+      "details": "The time is the one on OTT's ticket page, which may be when the doors open."
+    },
+    {
+      "id": "noah-939",
+      "promotion": "noah",
+      "show": "Pro Wrestling NOAH",
+      "title": "NOAH Apex Conquest 2027 in Yokohama",
+      "zone": "Asia/Tokyo",
+      "start": "2027-03-21T15:00:00+09:00",
+      "src": "noah",
+      "venue": "Yokohama Budokan in Yokohama, Japan",
+      "info": "https://www.noah.co.jp/schedule/939/",
+      "watch": [
+        {
+          "name": "Wrestle Universe",
+          "url": "https://www.wrestle-universe.com/en",
+          "note": "A stream of this show isn't listed yet."
+        }
+      ]
+    },
+    {
+      "id": "revpro-coventry-live-in-coventry-17",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Coventry 17",
+      "zone": "Europe/London",
+      "start": "2027-03-21T16:00:00+00:00",
+      "src": "revpro",
+      "venue": "HMV Empire in Coventry, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/coventry-live-in-coventry-17"
+    },
+    {
+      "id": "wxw-11332",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Mendig",
+      "zone": "Europe/Berlin",
+      "start": "2027-04-03T19:00:00+02:00",
+      "src": "wxw",
+      "venue": "Laacher-See-Halle in Mendig, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Mendig-11332.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "revpro-london-live-in-london-118",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In London 118",
+      "zone": "Europe/London",
+      "start": "2027-04-04T16:30:00+01:00",
+      "src": "revpro",
+      "venue": "Porchester Hall in London, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/london-live-in-london-118"
+    },
+    {
+      "id": "hog-2593733",
       "promotion": "hog",
       "show": "House of Glory",
       "title": "Culture Clash",
       "zone": "America/Los_Angeles",
       "start": "2027-04-09T20:00:00-07:00",
-      "venue": "The Globe Theatre in Los Angeles, CA",
+      "src": "hog",
+      "venue": "The Globe Theatre in Los Angeles",
+      "info": "https://www.tickettailor.com/events/houseofglorywrestling/2593733",
       "watch": [
         {
           "name": "House of Glory on YouTube",
-          "url": "https://www.youtube.com/@hogwrestling",
-          "note": "House of Glory links to its live streams here"
+          "url": "https://www.youtube.com/@hogwrestling/streams",
+          "note": "Its big shows have streamed here live and free since August 2026"
         }
       ],
-      "info": "https://www.tickettailor.com/events/houseofglorywrestling",
-      "details": "The start time is from the ticket page. Tickets are listed as sold out."
+      "details": "The start time is from the ticket page."
     },
     {
-      "id": "gcw-til-infinity-2026",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Til Infinity 2026",
-      "zone": "America/New_York",
-      "start": "2026-12-31T20:00:00-05:00",
-      "venue": "The Mecca in Ridgefield Park, NJ",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "GCW's annual New Year's Eve show."
-    },
-    {
-      "id": "gcw-dream-on-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Dream On 2027",
-      "zone": "America/New_York",
-      "start": "2027-01-10T16:00:00-05:00",
-      "venue": "American Dream in East Rutherford, NJ",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "gcw-bloodsport-gauntlet-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Bloodsport Reborn: Gauntlet to Glory, Phase 1",
-      "zone": "America/Chicago",
-      "start": "2027-01-17T17:00:00-06:00",
-      "venue": "Logan Square Auditorium in Chicago, IL",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "gcw-mississippi-mayhem-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Mississippi Mayhem",
-      "zone": "America/Chicago",
-      "start": "2027-01-29T20:00:00-06:00",
-      "venue": "Country Bull Events in Byhalia, MS",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "gcw-thats-on-me-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "That's On Me",
-      "zone": "America/Chicago",
-      "start": "2027-01-30T20:00:00-06:00",
-      "venue": "Gilley's in Dallas, TX",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "gcw-jcup-night-1-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Jersey J-Cup 2027, Night 1",
-      "zone": "America/New_York",
-      "start": "2027-02-20T19:00:00-05:00",
-      "venue": "The Mecca in Ridgefield Park, NJ",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "gcw-jcup-night-2-2027",
-      "promotion": "gcw",
-      "show": "Game Changer Wrestling",
-      "title": "Jersey J-Cup 2027, Night 2",
-      "zone": "America/New_York",
-      "start": "2027-02-21T19:00:00-05:00",
-      "venue": "The Mecca in Ridgefield Park, NJ",
-      "watch": [
-        {
-          "name": "TrillerTV",
-          "url": "https://www.trillertv.com/channel/game-changer-wrestling/"
-        }
-      ],
-      "info": "https://www.eventbrite.com/o/game-changer-wrestling-16962477962",
-      "details": "The start time is from the ticket page. A stream is usually listed closer to the date."
-    },
-    {
-      "id": "beyond-heavy-lives-2026",
-      "promotion": "indie",
-      "show": "Beyond Wrestling",
-      "title": "Heavy Lives the Crown 2026",
-      "zone": "America/New_York",
-      "start": "2026-12-31T22:00:00-05:00",
-      "watch": [
-        {
-          "name": "IWTV",
-          "url": "https://independentwrestling.tv/schedule",
-          "note": "Live with an IWTV subscription"
-        }
-      ],
-      "info": "https://independentwrestling.tv/schedule"
-    },
-    {
-      "id": "wrestling-open-261",
-      "promotion": "indie",
-      "show": "Wrestling Open",
-      "title": "Wrestling Open, episode 261",
-      "zone": "America/New_York",
-      "start": "2026-12-31T20:00:00-05:00",
-      "watch": [
-        {
-          "name": "IWTV",
-          "url": "https://independentwrestling.tv/schedule",
-          "note": "Live with an IWTV subscription"
-        }
-      ],
-      "info": "https://independentwrestling.tv/schedule"
-    },
-    {
-      "id": "czw-best-of-the-best-2027",
-      "promotion": "indie",
-      "show": "Combat Zone Wrestling",
-      "title": "CZW Best of the Best 2027",
-      "zone": "America/New_York",
-      "start": "2027-01-01T20:00:00-05:00",
-      "watch": [
-        {
-          "name": "IWTV",
-          "url": "https://independentwrestling.tv/schedule",
-          "note": "Live with an IWTV subscription"
-        }
-      ],
-      "info": "https://independentwrestling.tv/schedule"
-    },
-    {
-      "id": "beyond-cannonball-run-2027",
-      "promotion": "indie",
-      "show": "Beyond Wrestling",
-      "title": "Cannonball Run",
-      "zone": "America/New_York",
-      "start": "2027-01-02T15:00:00-05:00",
-      "watch": [
-        {
-          "name": "IWTV",
-          "url": "https://independentwrestling.tv/schedule",
-          "note": "Live with an IWTV subscription"
-        }
-      ],
-      "info": "https://independentwrestling.tv/schedule"
-    },
-    {
-      "id": "freelance-dues-are-paid-2027",
-      "promotion": "indie",
-      "show": "Freelance Wrestling",
-      "title": "Dues Are Paid",
-      "zone": "America/New_York",
-      "start": "2027-01-08T21:00:00-05:00",
-      "watch": [
-        {
-          "name": "IWTV",
-          "url": "https://independentwrestling.tv/schedule",
-          "note": "Live with an IWTV subscription"
-        }
-      ],
-      "info": "https://independentwrestling.tv/schedule"
-    },
-    {
-      "id": "revpro-london-115",
-      "promotion": "indie",
-      "show": "Revolution Pro Wrestling",
-      "title": "Live in London 115",
-      "zone": "Europe/London",
-      "start": "2027-01-03T16:30:00+00:00",
-      "venue": "Porchester Hall in London, England",
-      "watch": [
-        {
-          "name": "RevPro On Demand",
-          "url": "https://www.revproondemand.com",
-          "note": "RevPro's streaming service. A live stream isn't confirmed."
-        }
-      ],
-      "info": "https://www.revolutionprowrestling.com/"
-    },
-    {
-      "id": "revpro-london-116",
-      "promotion": "indie",
-      "show": "Revolution Pro Wrestling",
-      "title": "Live in London 116",
-      "zone": "Europe/London",
-      "start": "2027-01-31T16:30:00+00:00",
-      "venue": "Porchester Hall in London, England",
-      "watch": [
-        {
-          "name": "RevPro On Demand",
-          "url": "https://www.revproondemand.com",
-          "note": "RevPro's streaming service. A live stream isn't confirmed."
-        }
-      ],
-      "info": "https://www.revolutionprowrestling.com/"
-    },
-    {
-      "id": "revpro-high-stakes-2027",
-      "promotion": "indie",
-      "show": "Revolution Pro Wrestling",
-      "title": "High Stakes 2027",
-      "zone": "Europe/London",
-      "start": "2027-02-06T17:00:00+00:00",
-      "timeEstimated": true,
-      "premium": true,
-      "venue": "Liverpool Olympia in Liverpool, England",
-      "watch": [
-        {
-          "name": "RevPro On Demand",
-          "url": "https://www.revproondemand.com",
-          "note": "RevPro's streaming service. A live stream isn't confirmed."
-        }
-      ],
-      "info": "https://www.revolutionprowrestling.com/",
-      "details": "The ticket page lists 5 PM, which may be when doors open."
-    },
-    {
-      "id": "progress-201",
-      "promotion": "indie",
-      "show": "PROGRESS Wrestling",
-      "title": "Chapter 201: Unboxing IX, Snow Mercy",
-      "zone": "Europe/London",
-      "start": "2026-12-30T19:00:00+00:00",
-      "venue": "Electric Ballroom in London, England",
-      "watch": [
-        {
-          "name": "Hooked On Wrestling",
-          "url": "https://hookedonwrestling.tv/",
-          "note": "PROGRESS's streaming service"
-        }
-      ],
-      "info": "https://www.progresswrestling.com/"
-    },
-    {
-      "id": "progress-202",
-      "promotion": "indie",
-      "show": "PROGRESS Wrestling",
-      "title": "Chapter 202: Release the Hounds",
-      "zone": "Europe/London",
-      "date": "2027-01-31",
-      "venue": "Electric Ballroom in London, England",
-      "watch": [
-        {
-          "name": "Hooked On Wrestling",
-          "url": "https://hookedonwrestling.tv/",
-          "note": "PROGRESS's streaming service"
-        }
-      ],
-      "info": "https://www.progresswrestling.com/",
-      "details": "Doors open at 2 PM. The bell time isn't announced."
-    },
-    {
-      "id": "mlw-fusion-taping-atlanta-2027",
+      "id": "mlw-live-2027-04-10",
       "promotion": "mlw",
       "show": "Major League Wrestling",
-      "title": "MLW Fusion TV taping in Atlanta",
+      "title": "MLW Fusion TV taping in Charleston, SC",
       "zone": "America/New_York",
-      "date": "2027-02-20",
-      "venue": "Center Stage in Atlanta, GA",
+      "date": "2027-04-10",
+      "src": "mlw",
+      "info": "https://mlw.com/upcoming-events/",
       "watch": [
         {
           "name": "MLW",
           "url": "https://mlw.com/",
-          "note": "Taping. Episodes air later on MLW's platforms."
+          "note": "Taping. Episodes air later on Tubi."
         }
       ],
-      "details": "A live-audience taping for MLW Fusion. It is not broadcast live. The start time isn't announced."
+      "details": "A live-audience taping for MLW Fusion. It is not broadcast live."
+    },
+    {
+      "id": "north-the-ncl-cup-2027",
+      "promotion": "north",
+      "show": "NORTH Wrestling",
+      "title": "The NCL Cup 2027",
+      "zone": "Europe/London",
+      "start": "2027-04-10T18:30:00+01:00",
+      "timeEstimated": true,
+      "src": "north",
+      "venue": "Anarchy Brew Co in Newcastle, England",
+      "info": "https://www.northwrestling.co.uk/events/the-ncl-cup-2027",
+      "details": "The time is the one on NORTH's event page, which may be when the doors open.",
+      "watch": [
+        {
+          "name": "NORTH on Patreon",
+          "url": "https://www.patreon.com/northwrestlingncl",
+          "note": "Shows are posted here afterwards. No live stream is announced."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11295",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Obertraubling",
+      "zone": "Europe/Berlin",
+      "start": "2027-04-10T20:00:00+02:00",
+      "src": "wxw",
+      "venue": "Eventhall Airport in Obertraubling, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Obertraubling-11295.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "revpro-southampton-live-in-southampton-47",
+      "promotion": "indie",
+      "show": "Revolution Pro Wrestling",
+      "title": "Live In Southampton 47",
+      "zone": "Europe/London",
+      "start": "2027-04-11T16:30:00+01:00",
+      "src": "revpro",
+      "venue": "The 1865 in Southampton, England",
+      "watch": [
+        {
+          "name": "RevPro On Demand",
+          "url": "https://www.revproondemand.com",
+          "note": "RevPro's streaming service. A live stream isn't confirmed."
+        }
+      ],
+      "info": "https://www.revolutionprowrestling.com/events/southampton-live-in-southampton-47"
+    },
+    {
+      "id": "bodyslam-2027-04-16",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "Bornholmer Bash",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-04-16T20:00:00+02:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "The Dock in Nexø, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "wxw-11446",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "16 Carat Gold Revenge 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-04-17T18:00:00+02:00",
+      "src": "wxw",
+      "venue": "Forum Bielefeld in Bielefeld, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-16-Carat-Gold-Revenge-2027-Bielefeld-11446.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11271",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Papenburg",
+      "zone": "Europe/Berlin",
+      "start": "2027-04-24T20:00:00+02:00",
+      "src": "wxw",
+      "venue": "Alte Kesselschmiede in Papenburg, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Papenburg-11271.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11272",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Paderborn",
+      "zone": "Europe/Berlin",
+      "start": "2027-04-25T17:00:00+02:00",
+      "src": "wxw",
+      "venue": "Kulturwerkstatt Paderborn in Paderborn, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Paderborn-11272.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bodyslam-2027-04-30",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "Say When",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-04-30T20:00:00+02:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "VoxHall in Aarhus, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "progress-chapter-206-the-glasgow-kiss",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Chapter 206: The Glasgow Kiss",
+      "zone": "Europe/London",
+      "start": "2027-04-30T19:00:00+01:00",
+      "src": "progress",
+      "venue": "Braehead Arena",
+      "info": "https://www.progresswrestling.com/event/chapter-206-the-glasgow-kiss/",
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "bodyslam-2027-05-01",
+      "promotion": "bodyslam",
+      "show": "BODYSLAM Wrestling",
+      "title": "Kampdag",
+      "zone": "Europe/Copenhagen",
+      "start": "2027-05-01T20:00:00+02:00",
+      "src": "bodyslam",
+      "timeEstimated": true,
+      "venue": "Pumpehuset in Copenhagen, Denmark",
+      "info": "https://bodyslam.dk/wrestling-billetter/",
+      "watch": [
+        {
+          "name": "IWTV",
+          "url": "https://independentwrestling.tv/promotions/bodyslam",
+          "note": "BODYSLAM shows are on IWTV. A live stream of this one isn't confirmed."
+        }
+      ],
+      "details": "The time is the one on the ticket page, which may be when the doors open."
+    },
+    {
+      "id": "wxw-11440",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "True Colors 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-08T18:00:00+02:00",
+      "src": "wxw",
+      "venue": "Batschkapp in Frankfurt, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-True-Colors-2027-Frankfurt-11440.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11208",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "We Love Wrestling Live: Erfurt",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-14T20:00:00+02:00",
+      "src": "wxw",
+      "venue": "From Hell in Erfurt, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-We-Love-Wrestling-LIVE-Erfurt-11208.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "mlw-live-2027-05-15",
+      "promotion": "mlw",
+      "show": "Major League Wrestling",
+      "title": "MLW Fusion TV taping in Chicago",
+      "zone": "America/Chicago",
+      "date": "2027-05-15",
+      "src": "mlw",
+      "info": "https://mlw.com/upcoming-events/",
+      "watch": [
+        {
+          "name": "MLW",
+          "url": "https://mlw.com/",
+          "note": "Taping. Episodes air later on Tubi."
+        }
+      ],
+      "details": "A live-audience taping for MLW Fusion. It is not broadcast live."
+    },
+    {
+      "id": "wxw-11442-1",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Wrestling EM 2027: Saturday",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-15T19:00:00+02:00",
+      "src": "wxw",
+      "venue": "Hellraiser in Leipzig, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Wrestling-EM-2027-Leipzig-11442.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11442-2",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Wrestling EM 2027: Sunday Afternoon",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-16T15:00:00+02:00",
+      "src": "wxw",
+      "venue": "Hellraiser in Leipzig, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Wrestling-EM-2027-Leipzig-11442.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11442-3",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Wrestling EM 2027: Sunday Evening",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-16T19:00:00+02:00",
+      "src": "wxw",
+      "venue": "Hellraiser in Leipzig, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Wrestling-EM-2027-Leipzig-11442.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11242",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Broken Rules 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-05-17T17:00:00+02:00",
+      "src": "wxw",
+      "venue": "Stromwerk Kulturarena Kraftwerk Mitte in Dresden, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Broken-Rules-2027-Dresden-11242.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "progress-super-strong-style-16-2027-day-one",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Super Strong Style 16: Manchester: Men's Day One",
+      "zone": "Europe/London",
+      "start": "2027-05-29T15:00:00+01:00",
+      "src": "progress",
+      "venue": "O2 Ritz Manchester",
+      "info": "https://www.progresswrestling.com/event/super-strong-style-16-2027-day-one/",
+      "premium": true,
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "progress-super-strong-style-16-2027-day-two",
+      "promotion": "indie",
+      "show": "PROGRESS Wrestling",
+      "title": "Super Strong Style 16: Manchester: Men's Day Two",
+      "zone": "Europe/London",
+      "start": "2027-05-30T15:00:00+01:00",
+      "src": "progress",
+      "venue": "O2 Ritz Manchester",
+      "info": "https://www.progresswrestling.com/event/super-strong-style-16-2027-day-two/",
+      "premium": true,
+      "watch": [
+        {
+          "name": "Hooked On Wrestling",
+          "url": "https://hookedonwrestling.tv/",
+          "note": "PROGRESS's streaming service"
+        }
+      ]
+    },
+    {
+      "id": "wxw-11435",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Drive of Champions 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-06-12T19:00:00+02:00",
+      "src": "wxw",
+      "venue": "Turbinenhalle in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Drive-of-Champions-2027-Oberhausen-11435.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
+    },
+    {
+      "id": "north-party-til-you-puke-2027-night-1",
+      "promotion": "north",
+      "show": "NORTH Wrestling",
+      "title": "Party Til You Puke Weekender 2027: Night 1",
+      "zone": "Europe/London",
+      "start": "2027-07-24T18:30:00+01:00",
+      "timeEstimated": true,
+      "src": "north",
+      "venue": "Anarchy Brew Co in Newcastle, England",
+      "info": "https://www.northwrestling.co.uk/events/party-til-you-puke-2027-night-1",
+      "details": "The time is the one on NORTH's event page, which may be when the doors open.",
+      "watch": [
+        {
+          "name": "NORTH on Patreon",
+          "url": "https://www.patreon.com/northwrestlingncl",
+          "note": "Shows are posted here afterwards. No live stream is announced."
+        }
+      ]
+    },
+    {
+      "id": "north-party-til-you-puke-2027-night-2",
+      "promotion": "north",
+      "show": "NORTH Wrestling",
+      "title": "Party Til You Puke Weekender 2027: Night 2",
+      "zone": "Europe/London",
+      "start": "2027-07-25T18:30:00+01:00",
+      "timeEstimated": true,
+      "src": "north",
+      "venue": "Anarchy Brew Co in Newcastle, England",
+      "info": "https://www.northwrestling.co.uk/events/party-til-you-puke-2027-night-2",
+      "details": "The time is the one on NORTH's event page, which may be when the doors open.",
+      "watch": [
+        {
+          "name": "NORTH on Patreon",
+          "url": "https://www.patreon.com/northwrestlingncl",
+          "note": "Shows are posted here afterwards. No live stream is announced."
+        }
+      ]
+    },
+    {
+      "id": "wxw-11436",
+      "promotion": "wxw",
+      "show": "wXw",
+      "title": "Shortcut to the Top 2027",
+      "zone": "Europe/Berlin",
+      "start": "2027-08-14T19:00:00+02:00",
+      "src": "wxw",
+      "venue": "Turbinenhalle in Oberhausen, Germany",
+      "info": "https://www.wxw-wrestling.com/pages/posts/wXw-Shortcut-to-the-Top-2027-Oberhausen-11436.php",
+      "watch": [
+        {
+          "name": "MyAEW",
+          "url": "https://myaew.com/",
+          "note": "Some wXw shows stream live here. This one isn't confirmed."
+        }
+      ]
     }
   ]
 }

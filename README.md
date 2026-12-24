@@ -1,8 +1,20 @@
 # Bell Time event feed
 
-Events for the Bell Time wrestling schedule app that can't be read automatically: Japanese, Mexican and independent promotions, and one-off shows. The app reads `events.json` from this repository every time it checks for changes, so a change here reaches the app without an app update.
+Events for the Bell Time wrestling schedule app that its other sources don't cover: independent and Japanese promotions, one-off shows, match cards and corrections. The app reads `events.json` from this repository, so a change here reaches the app without an app update.
+
+## How it is kept up to date
+
+Every half hour a GitHub Action runs `update.py`, which reads promotions' own public pages and saves `events.json` when something changed.
+
+- Read automatically: House of Glory's ticket page, NOAH, Revolution Pro, PROGRESS, wXw, Over The Top Wrestling, EVE, NORTH, ATTACK!, BODYSLAM, DEFY, MLW, Maple Leaf Pro, IWTV's live schedule, and the matches and start times in Pro Wrestling Dot Net's previews of weekly shows.
+- Optional: live streams scheduled on YouTube. Add a YouTube Data API key as the repository secret `YOUTUBE_API_KEY`.
+- If a site can't be read, its shows from last time are kept.
+- Not read, because their terms forbid it: AEW, MyAEW, Wrestle Universe and Eventbrite. A test keeps their addresses out of the updater.
+- `manual.json` holds entries checked by hand. They win over the automatic ones. **Edit that file, not `events.json`**, which is written over. An entry with `"with": "noah"` only adds details to a show on NOAH's own schedule, which always sets the date and time.
 
 Only add events from a source you can name. If the start time isn't announced, use `date` instead of `start`. If two sources disagree, say so in `details`.
+
+Tests: `python3 -m unittest test_update`
 
 ## Format
 
@@ -29,6 +41,8 @@ Only add events from a source you can name. If the start time isn't announced, u
 ```
 
 - `start` is an exact moment with its offset. `timeEstimated: true` marks it as an estimate. Use `"date": "2027-01-01"` instead when no time is announced.
-- `promotion` is one of: wwe, aew, tna, roh, hog, mlp, njpw, noah, stardom, tjpw, cmll, mlw, gcw, nwa, indie.
+- `promotion` is one of: wwe, aew, tna, roh, hog, mlp, njpw, noah, stardom, tjpw, cmll, mlw, revpro, progress, wxw, ott, eve, north, attack, bodyslam, beyond, czw, defy, or indie for any other, with its name as `show`.
+- `correctionOnly: true` marks an entry that only fixes a show the app gets from another source. It never appears on its own.
+- `src` names the reader an automatic entry came from.
 - `card`, `watch`, `commentary`, `details`, `venue` and `premium` are optional.
 - Keep `id` the same when you correct an event, so the app notices the change and moves calendar entries.
